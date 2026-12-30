@@ -1,0 +1,31 @@
+{
+  "title": "Exact Load-Split and Optimal Design-Split Thresholds for the 1D Euler-Bernoulli Beam Green's Diagonal Minimax",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/euler-bernoulli-beam-green-diagonal-split-thresholds",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For the 1D clamped and hinged Euler-Bernoulli beam on [0,1] with Winkler elastic foundation measure mu of total stiffness M, we determine the minimax pointwise static compliance S_4(mu) = max_x G_mu(x,x). While the worst load splits symmetrically off the midpoint at M_load = 192 (clamped) and 96 (hinged), the single central spring remains uniquely optimal up to M_split = 338.4188 and 167.7266, governed by exact degree-4 and degree-6 polynomials. The global dual positivity certificates are formalized in Lean 4 and verified by a zero-libm multiprecision C99 program.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Euler-Bernoulli beam",
+    "Green function",
+    "Winkler foundation",
+    "minimax compliance",
+    "bifurcation threshold",
+    "Sobolev constant"
+  ],
+  "language": "eng"
+}

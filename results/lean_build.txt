@@ -1,0 +1,23 @@
+$ cd lean && lake build && lake env lean AxiomsCheck.lean && (ulimit -s 65536 && lake env leanchecker -v BeamMinimax)
+⚠ [18250/18262] Replayed BeamMinimax.Defs
+warning: BeamMinimax/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18262] Ran BeamMinimax.Defs:irArts
+warning: BeamMinimax/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18262] Replayed BeamMinimax.Certificates
+warning: BeamMinimax/Certificates.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18262] Ran BeamMinimax.Certificates:irArts
+warning: BeamMinimax/Certificates.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18262 jobs).
+'BeamMinimax.clamped_stationary_and_split_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BeamMinimax.hinged_stationary_and_split_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BeamMinimax.beam_global_positivity_clamped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BeamMinimax.beam_global_positivity_hinged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BeamMinimax.dual_minimax_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeamMinimax.Defs
+replaying BeamMinimax.ClampedCert
+replaying BeamMinimax.Certificates
+replaying BeamMinimax.Stationary
+replaying BeamMinimax.HingedCert
+replaying BeamMinimax
+leanchecker -v BeamMinimax (ulimit -s 65536): exit 0
+ok   lean-challenge-check: 5 theorem(s), 130 lines, sha256=86fd4f2a266994f1dba4c360972cd497a37eeb0ef9e1efbcfb6ab3c0a6c7c959

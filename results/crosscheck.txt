@@ -1,0 +1,8 @@
+[ok] clamped M(r) derivative strictly positive on (0, 1/sqrt(5))
+[ok] clamped P_cl(0) < 0 and P_cl(39/200) > 0
+[ok] hinged M(r) derivative numerator positive on (0, 1)
+[ok] hinged P_hi(0) < 0 and P_hi(61/250) > 0
+[ok] clamped M=195, a=1/100: K_2spr(0) > b/(b+M) baseline
+[ok] hinged M=97, a=1/100: K_2spr(0) > b/(b+M) baseline
+[ok] clamped boundary concentration M=192, eps=1/2000 within 1e-11 of 1
+crosscheck.py: 7/7 checks passed

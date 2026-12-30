@@ -1,0 +1,7 @@
+import BeamMinimax
+
+#print axioms BeamMinimax.clamped_stationary_and_split_poly
+#print axioms BeamMinimax.hinged_stationary_and_split_poly
+#print axioms BeamMinimax.beam_global_positivity_clamped
+#print axioms BeamMinimax.beam_global_positivity_hinged
+#print axioms BeamMinimax.dual_minimax_sufficient

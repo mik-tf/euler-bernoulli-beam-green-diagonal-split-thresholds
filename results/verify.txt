@@ -1,0 +1,22 @@
+[ok] clamped_sympy_positivity_cert: R=39/200
+[ok] clamped_sturm_root_count: c1=1, c2=0
+  clamped: r_* = 0.19490713173322143258828446724385221881883512355507
+  clamped: M_split = 338.41878752272150312551527744937127737662308084220
+[ok] hinged_sympy_positivity_cert: R=61/250
+[ok] hinged_sturm_root_count: c1=1, c2=0
+  hinged: r_* = 0.24327990780333474119541489262834784372372310570153
+  hinged: M_split = 167.72662232766616605734844806974332071858896462370
+[ok] clamped_M_split_50d: 338.418787522721503125515
+[ok] hinged_M_split_50d: 167.726622327666166057348
+[ok] clamped_boundary_supremum_limit: 1/b - G(1/2,1/2) at physical x=5e-7 is 1.221e-25
+[ok] hinged_boundary_supremum_limit: 1/b - G(1/2,1/2) at physical x=5e-7 is 4.883e-13
+[ok] clamped_subcritical_midpoint
+[ok] clamped_intermediate_M195: S0=0.00258398169045, S2-S0=7.7888e-7
+[ok] clamped_supercritical_M339.5: S2-S0=-2.1446e-11
+[ok] clamped_beats_uniform_M300: central=0.002063537366, uniform=0.003317336361
+[ok] hinged_subcritical_midpoint
+[ok] hinged_intermediate_M97: S0=0.00689655396355, S2-S0=1.3865e-6
+[ok] hinged_supercritical_M168.5: S2-S0=-6.1833e-11
+[ok] hinged_beats_uniform_M300: central=0.003444182789, uniform=0.005324507541
+[ok] hinged_uniform_bvp_vs_fourier: diff=4.277e-10
+verify.py: 17/17 checks passed

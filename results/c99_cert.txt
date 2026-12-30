@@ -1,0 +1,20 @@
+Compiler: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+SELFTEST PASS: control passed, all 4 sabotage mutants rejected
+[cert] J_clamped (0<=y<=r)    R=39/200 nonneg_terms=40 neg_terms=0 -> PASS
+[cert] F0-Bout_cl (r<=y<=1)   R=39/200 nonneg_terms=88 neg_terms=0 -> PASS
+[sturm] P_cl roots in (0, 39/200)=1, in (39/200, 1/2)=0
+[root] clamped r_* in [0.19490713173322, 0.19490713173323]
+[root] clamped M_split in [338.418787522721, 338.418787522722]
+[cert] J_hinged (0<=y<=r)     R=61/250 nonneg_terms=32 neg_terms=0 -> PASS
+[cert] F0-Bout_hi (r<=y<=1)   R=61/250 nonneg_terms=74 neg_terms=0 -> PASS
+[sturm] P_hi roots in (0, 61/250)=1, in (61/250, 3/5)=0
+[root] hinged  r_* in [0.24327990780333, 0.24327990780334]
+[root] hinged  M_split in [167.726622327666, 167.726622327667]
+[load] M_load=192 clamped roots in (0, 1)=0; M_load=96 hinged roots in (0, 1)=0
+[cex] clamped M=195 (load split, central optimal)    D_central_lo=0.4961244845 > b/(b+M), K_2spr(0)=0.4962740300 -> PASS (central wins)
+[cex] clamped M=339.5 (above M_split, 2-spring wins) global_2spr_lt_central: [0,a]=1 [a,1]=1 -> PASS (2-spring strictly lowers S4)
+[cex] hinged M=97 (load split, central optimal)      D_central_lo=0.3310345902 > b/(b+M), K_2spr(0)=0.3311011423 -> PASS (central wins)
+[cex] hinged M=168.5 (above M_split, 2-spring wins)  global_2spr_lt_central: [0,a]=1 [a,1]=1 -> PASS (2-spring strictly lowers S4)
+SUMMARY: ALL PASS (sabotage=0)
+-O0 == -O2 (SHA256=c90cf8a501676bbfea46cad7f95fc5956470985d13fdbfa5cb03c05b50a52650, UBSan+ASan identical)
+FMA=0

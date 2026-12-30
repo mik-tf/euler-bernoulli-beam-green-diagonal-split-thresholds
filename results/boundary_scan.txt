@@ -1,0 +1,21 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: Exact Load-Split and Optimal Design-Split Thresholds for the 1D Euler-Bernoulli Beam Green's Diagonal Minimax
+Date: 2026-12-30
+Status: PASS
+
+1. Theorem 1 (Supremum, smooth-density relaxation, uniqueness, and dual optimality):
+   - Boundary M = 0: excluded by hypothesis M > 0; at M = 0, S_4(0) = 1/b with unique worst load x = 1/2.
+   - Interior vs closed support in supremum: endpoint mass at 0 or 1 vanishes on H^2_0 / H^2 cap H^1_0 (since u(0)=u(1)=0), so any measure with mu((0,1)) > 0 satisfies S_4(mu) < 1/b strictly, while interior concentration mu_eps = M delta_eps approaches 1/b (O(eps^4) clamped, O(eps^2) hinged).
+   - Smooth-density relaxation: compact embedding H^2(0,1) -> C^1([0,1]) gives uniform convergence G_{V_n} -> G_mu for weak-* approximations V_n dx -> mu, so inf_{V smooth} S_4(V) = min_{mu} S_4(mu).
+   - Uniqueness of mu_*: strict positivity F_nu > 0 on supp(mu_1) cup supp(mu_2), equality in the averaged tangent bound holding for all x in supp(nu) (forcing G_{mu_1}(x,.) = G_{mu_2}(x,.)), and weak-equation subtraction G_{mu_1}(x,.) d(mu_1 - mu_2) = 0 (since mu_j({0,1}) = 0 via F_nu(0)=F_nu(1)=0 < F_max and H is dense in C_0(0,1)), hence mu_1 = mu_2.
+
+2. Theorem 2 (Exact worst-load split threshold M_load):
+   - Boundary M = M_load (192 clamped, 96 hinged): D''(0) = 0, D(r) <= D(0) for all r in [0, 1], verified by exact C99 Sturm count 0 across the full interval (0, 1) at M = 192 and M = 96.
+   - Pole boundary of stationary curve: clamped M(r)/192 = (1+r)^2/(1-5r^2) diverges at r = 1/sqrt(5) = 0.44721359...; hinged M(r)/48 = 8(1+r)/(3r^3 - 12r^2 - 2r + 4) diverges at the unique root r_max = 0.53129748... in (0, 1).
+   - Boundary x = 0, 1: G_mu(0,0) = G_mu(1,1) = 0 for all mu >= 0.
+
+3. Theorem 3 (Exact optimal design-split threshold M_split):
+   - Boundary M = M_split (r = r_*): P(r_*) = 0, F''(0) = 0, global certificate J >= 0 on [0, r_*] and F(0) - F_out >= 0 on [r_*, 1] holds at r = r_* <= R (39/200 clamped, 61/250 hinged), verified in Lean 4 and C99.
+   - Denominator non-vanishing: clamped 1 - r > 0, 2r + 1 > 0, 1 - 5r^2 > 0 on [0, 39/200]; hinged 2 - r > 0, r^2 - 2r - 2 < -1 < 0, 3r^3 - 12r^2 - 2r + 4 > 0 on [0, 61/250].
+   - Boundary y = 0, y = r, y = 1: y = 0 is the reference F(0); y = r gives F_in(r, r) = F_out(r, r); y = 1 gives F_out(r, 1) = 0 <= F_in(r, 0).
+   - Supercritical M > M_split: F''(0) > 0 for all r in (r_*, r_max), proved by combining Sturm count 1 on (0, R) (with P(0) < 0, P(R) > 0, so P(r) > 0 on (r_*, R]) and Sturm count 0 on (R, 1/2) clamped or (R, 3/5) hinged; explicit rational two-spring certificates verified in C99 at M = 339.5 (clamped, a = 1/1000) and M = 168.5 (hinged, a = 1/1000).
