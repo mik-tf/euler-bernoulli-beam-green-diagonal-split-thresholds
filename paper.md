@@ -2,7 +2,7 @@
 title: "Exact Load-Split and Optimal Design-Split Thresholds for the 1D Euler-Bernoulli Beam Green's Diagonal Minimax"
 description: "For the 1D clamped and hinged Euler-Bernoulli beam on the unit interval with Winkler measure mu of total stiffness M, we determine the minimax pointwise compliance S_4(mu) = max_x G_mu(x,x). While the worst load splits off the midpoint at M_load = 192 (clamped) and 96 (hinged), the single central spring remains uniquely optimal up to M_split = 338.4188 and 167.7266."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 49R05 (primary); 34B27, 74K10, 74P05, 49J35 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822584](https://doi.org/10.5281/zenodo.25822584). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -341,7 +341,7 @@ We have established the complete structure of the fourth-order Euler-Bernoulli b
 
 # Code and data {#sec.code}
 
-This archive contains the Lean 4 project in `lean/`, the C99 certifier and Python scripts in `code/`, the verification logs and checksums in `results/`, the figures in `figures/`, and a plain-language introduction in `intro/`. The Python scripts require Python 3 with NumPy, SymPy, mpmath, and Matplotlib (no SciPy). `make check` runs `code/verify.py`, `make c99` runs `code/run_c99.sh`, `make figures` redraws the figures, and `make lean` builds and checks the Lean 4 library. The code and data are archived at https://github.com/mik-tf/euler-bernoulli-beam-green-diagonal-split-thresholds; the archived DOI is added in version 1.0.1.
+This archive contains the Lean 4 project in `lean/`, the C99 certifier and Python scripts in `code/`, the verification logs and checksums in `results/`, the figures in `figures/`, and a plain-language introduction in `intro/`. The Python scripts require Python 3 with NumPy, SymPy, mpmath, and Matplotlib (no SciPy). `make check` runs `code/verify.py`, `make c99` runs `code/run_c99.sh`, `make figures` redraws the figures, and `make lean` builds and checks the Lean 4 library. The code and data are archived at https://github.com/mik-tf/euler-bernoulli-beam-green-diagonal-split-thresholds (DOI: 10.5281/zenodo.25822584).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

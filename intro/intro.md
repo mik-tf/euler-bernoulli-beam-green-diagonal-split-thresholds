@@ -2,7 +2,7 @@
 title: "When should you split a beam support? An introduction to load and design thresholds"
 description: "A plain-language introduction to the paper: supporting a beam with one central spring stays optimal long after the worst load splits into two off-center peaks, breaking only at a higher stiffness threshold."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "When should you split a beam support?"
 
 **Keywords.** Euler-Bernoulli beam; elastic foundation; minimax design; Green's function; bifurcation threshold.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822584](https://doi.org/10.5281/zenodo.25822584). This text is licensed under CC BY 4.0.*
 
 Press down on a flexible ruler held flat at both ends, and it bends most when you push right at the middle. Now suppose you place a single spring beneath the midpoint to brace it. As you make that central spring stiffer, pushing at the middle becomes harder, until eventually the ruler bends more when you push slightly to the left or right of center. A natural guess is that as soon as the worst spot to push leaves the middle, you ought to split your single spring into two smaller springs to guard both new weak spots. That guess turns out to be wrong. It accompanies the research paper *Exact Load-Split and Optimal Design-Split Thresholds for the 1D Euler-Bernoulli Beam Green's Diagonal Minimax*, which contains the complete proofs, the Lean 4 formalization, and the exact verification programs.
 

@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822584](https://doi.org/10.5281/zenodo.25822584))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822584.svg)](https://doi.org/10.5281/zenodo.25822584)
 
 Given a unit Euler-Bernoulli beam with clamped or hinged ends resting on a nonnegative Winkler elastic foundation measure $\mu$ of total stiffness $\mu([0,1]) = M > 0$, we determine the minimax worst-case static compliance $S_4(\mu) = \max_{x\in[0,1]} G_\mu(x,x)$ and prove that the worst-load bifurcation $M_{\mathrm{load}}$ and the optimal design-splitting bifurcation $M_{\mathrm{split}}$ are strictly separated.
 
@@ -41,7 +43,7 @@ The Lean 4 project builds with zero `sorry` and only the standard Lean axioms (`
 
 ## Cite as
 
-Michaël Perreault, *Exact Load-Split and Optimal Design-Split Thresholds for the 1D Euler-Bernoulli Beam Green's Diagonal Minimax*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Exact Load-Split and Optimal Design-Split Thresholds for the 1D Euler-Bernoulli Beam Green's Diagonal Minimax*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
